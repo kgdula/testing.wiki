@@ -1,7 +1,9 @@
 Enter description of final prototype. 
 
-Add photos.
+***
 
-Describe future steps.
+> Add photos.
 
-Share what you learned. 
+> Describe future steps.
+
+> Share what you learned. 
